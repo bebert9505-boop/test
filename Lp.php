@@ -18,8 +18,8 @@
 <meta property="og:image" content="https://i.ibb.co/v6ymX2KG/8cb7cb8a-0cad-4977-a6c1-c9867696699b.webp"/>
 <meta name="theme-color" content="#a17900"/>
 <meta property="og:image:alt" content="SLOT777"/> 
-<link rel="apple-touch-icon" href="https://www.5thwallforum.com/img/icon.webp"/>
-<link rel="shortcut icon" type="image/ico" href="https://www.5thwallforum.com/img/icon.webp">
+<link rel="apple-touch-icon" href="https://baim99h.com/storage/webpersonalize/23d9b08c-7e55-4de7-8231-876bd20f5983.png"/>
+<link rel="shortcut icon" type="image/ico" href="https://baim99h.com/storage/webpersonalize/23d9b08c-7e55-4de7-8231-876bd20f5983.png">
 <meta name="robots" content="index, follow">
 <meta name="googlebot" content="index,follow">
 <meta name="language" content="id"/>
@@ -540,7 +540,7 @@ table tbody>tr:nth-child(odd)>th{
   <tr>
     <td>
       <a href="https://baim99h.com/" target="_top" rel="noopener nofollow" class="help-button">
-        <amp-img layout="fixed" width="24" height="24" src="https://www.5thwallforum.com/img/icon.webp" alt="Bantuan"></amp-img>
+        <amp-img layout="fixed" width="24" height="24" src="https://baim99h.com/storage/webpersonalize/23d9b08c-7e55-4de7-8231-876bd20f5983.png" alt="Bantuan"></amp-img>
         SITUS SLOT GACOR
       </a>
     </td>
@@ -741,7 +741,7 @@ table tbody>tr:nth-child(odd)>th{
 </div>
 </footer>
 <div class="fixed-footer">
-  <a href="https://baim99h.com/" target="_top" rel="nofollow"><amp-img layout="intrinsic" class="live-chat-icon" height="75" width="75" src="https://www.5thwallforum.com/img/login.png" alt="login"></amp-img>Login</a><a class="duarr" href="https://baim99h.com/" target="_top" rel="nofollow"><amp-img class="center" layout="intrinsic" height="75" width="75" src="https://www.5thwallforum.com/img/icon.webp" alt="Daftar"></amp-img>Daftar</a><a href="https://baim99h.com/" target="_top" rel="nofollow noopener" class="js_live_chat_link live-chat-link"><amp-img class="live-chat-icon" layout="intrinsic" height="75" width="75" src="https://www.5thwallforum.com/img/live-chat.png" alt="Live Chat"></amp-img>Chat</a>
+  <a href="https://baim99h.com/" target="_top" rel="nofollow"><amp-img layout="intrinsic" class="live-chat-icon" height="75" width="75" src="https://www.5thwallforum.com/img/login.png" alt="login"></amp-img>Login</a><a class="duarr" href="https://baim99h.com/" target="_top" rel="nofollow"><amp-img class="center" layout="intrinsic" height="75" width="75" src="https://baim99h.com/storage/webpersonalize/23d9b08c-7e55-4de7-8231-876bd20f5983.png" alt="Daftar"></amp-img>Daftar</a><a href="https://baim99h.com/" target="_top" rel="nofollow noopener" class="js_live_chat_link live-chat-link"><amp-img class="live-chat-icon" layout="intrinsic" height="75" width="75" src="https://www.5thwallforum.com/img/live-chat.png" alt="Live Chat"></amp-img>Chat</a>
 </div>
 </a>
 				
