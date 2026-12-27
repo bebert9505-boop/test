@@ -399,8 +399,8 @@ section{padding:64px 0}
     </nav>
 
     <div class="header-cta">
-      <a class="btn btn-ghost" href="https://linkaku.homes/userhoki" rel="noopener">Login</a>
-      <a class="btn btn-gold" href="https://linkaku.homes/userhoki" rel="noopener">Daftar</a>
+      <a class="btn btn-ghost" href="https://link3.dewi67.net/register?ref=V44FMP2B" rel="noopener">Login</a>
+      <a class="btn btn-gold" href="https://link3.dewi67.net/register?ref=V44FMP2B" rel="noopener">Daftar</a>
       <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="nav">☰</button>
     </div>
   </div>
@@ -420,8 +420,8 @@ section{padding:64px 0}
         </p>
 
         <div class="hero-actions">
-          <a class="btn btn-gold btn-lg" href="https://linkaku.homes/userhoki" rel="noopener">Daftar Sekarang →</a>
-          <a class="btn btn-ghost btn-lg" href="https://linkaku.homes/userhoki" rel="noopener">Login Member</a>
+          <a class="btn btn-gold btn-lg" href="https://link3.dewi67.net/register?ref=V44FMP2B" rel="noopener">Daftar Sekarang →</a>
+          <a class="btn btn-ghost btn-lg" href="https://link3.dewi67.net/register?ref=V44FMP2B" rel="noopener">Login Member</a>
         </div>
 
         <ul class="trust">
@@ -435,9 +435,9 @@ section{padding:64px 0}
         <h2>Akses Cepat</h2>
         <p class="sub">Pilih salah satu tombol di bawah ini.</p>
 
-        <a class="btn btn-gold btn-block btn-lg" href="https://linkaku.homes/userhoki" rel="noopener">Daftar Akun</a>
+        <a class="btn btn-gold btn-block btn-lg" href="https://link3.dewi67.net/register?ref=V44FMP2B" rel="noopener">Daftar Akun</a>
         <div style="height:12px"></div>
-        <a class="btn btn-ghost btn-block btn-lg" href="https://linkaku.homes/userhoki" rel="noopener">Masuk ke Akun</a>
+        <a class="btn btn-ghost btn-block btn-lg" href="https://link3.dewi67.net/register?ref=V44FMP2B" rel="noopener">Masuk ke Akun</a>
 
         <div class="stats">
           <div class="stat"><b>24/7</b><small>Akses</small></div>
@@ -535,8 +535,8 @@ section{padding:64px 0}
       <h2 id="cta-title">Siap Memulai?</h2>
       <p>Akses halaman resmi Gagatoto sekarang juga melalui tombol di bawah ini.</p>
       <div class="cta-actions">
-        <a class="btn btn-gold btn-lg" href="https://linkaku.homes/userhoki" rel="noopener">Daftar Sekarang →</a>
-        <a class="btn btn-ghost btn-lg" href="https://linkaku.homes/userhoki" rel="noopener">Login Member</a>
+        <a class="btn btn-gold btn-lg" href="https://link3.dewi67.net/register?ref=V44FMP2B" rel="noopener">Daftar Sekarang →</a>
+        <a class="btn btn-ghost btn-lg" href="https://link3.dewi67.net/register?ref=V44FMP2B" rel="noopener">Login Member</a>
       </div>
     </div>
   </section>
@@ -620,8 +620,8 @@ section{padding:64px 0}
       <div>
         <h4>Akses Cepat</h4>
         <ul>
-          <li><a href="https://linkaku.homes/userhoki" rel="noopener">Daftar</a></li>
-          <li><a href="https://linkaku.homes/userhoki" rel="noopener">Login</a></li>
+          <li><a href="https://link3.dewi67.net/register?ref=V44FMP2B" rel="noopener">Daftar</a></li>
+          <li><a href="https://link3.dewi67.net/register?ref=V44FMP2B" rel="noopener">Login</a></li>
         </ul>
       </div>
     </div>
