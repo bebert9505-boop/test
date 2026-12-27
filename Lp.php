@@ -5,31 +5,31 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <!-- ====== GANTI domain di bawah dengan domain Anda ====== -->
-<link rel="canonical" href="https://hotelnarison.com/">
+<link rel="canonical" href="https://hotelnavyaheights.com/">
 <!-- <meta name="google-site-verification" content="ISI_KODE_VERIFIKASI_ANDA"> -->
 
-<title>Gagatoto — Halaman Resmi Daftar &amp; Login</title>
-<meta name="description" content="Halaman resmi Gagatoto. Akses pendaftaran dan login lewat satu halaman yang ringan, jelas, dan nyaman dibaca dari ponsel maupun komputer. Khusus pengguna 18+.">
+<title>Gagatoto — Daftar &amp; Login Resmi | Langsung Satu Klik</title>
+<meta name="description" content="Halaman resmi Gagatoto. Klik Daftar atau Login untuk langsung menuju halaman resmi. Ringan, cepat, nyaman dibuka dari HP maupun komputer. Khusus pengguna 18+.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#faf8f5">
+<meta name="theme-color" content="#FFFDF5">
 <meta name="author" content="Gagatoto">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="id_ID">
 <meta property="og:site_name" content="Gagatoto">
-<meta property="og:title" content="Gagatoto — Halaman Resmi Daftar &amp; Login">
-<meta property="og:description" content="Satu halaman untuk daftar dan login Gagatoto. Ringan, jelas, nyaman dibaca. Khusus pengguna 18+.">
-<meta property="og:url" content="https://hotelnarison.com/">
-<meta property="og:image" content="https://hotelnarison.com/og-image.jpg">
+<meta property="og:title" content="Gagatoto — Daftar &amp; Login Resmi">
+<meta property="og:description" content="Klik Daftar atau Login untuk langsung menuju halaman resmi Gagatoto. Ringan, cepat, mobile friendly. Khusus 18+.">
+<meta property="og:url" content="https://hotelnavyaheights.com/">
+<meta property="og:image" content="https://hotelnavyaheights.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Gagatoto — Halaman Resmi Daftar &amp; Login">
-<meta name="twitter:description" content="Satu halaman untuk daftar dan login Gagatoto. Ringan, jelas, nyaman dibaca. Khusus pengguna 18+.">
-<meta name="twitter:image" content="https://hotelnarison.com/og-image.jpg">
+<meta name="twitter:title" content="Gagatoto — Daftar &amp; Login Resmi">
+<meta name="twitter:description" content="Klik Daftar atau Login untuk langsung menuju halaman resmi Gagatoto. Khusus 18+.">
+<meta name="twitter:image" content="https://hotelnavyaheights.com/og-image.jpg">
 
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231c1917'/%3E%3Ctext x='50%25' y='60%25' font-family='Georgia,serif' font-size='36' fill='%23faf8f5' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0A'/%3E%3Ctext x='50%25' y='62%25' font-family='Arial,Helvetica,sans-serif' font-size='38' font-weight='900' fill='%23C8FF00' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
 
 <!-- ================= STRUCTURED DATA ================= -->
 <script type="application/ld+json">
@@ -38,29 +38,29 @@
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://hotelnarison.com/#website",
-      "url": "https://hotelnarison.com/",
+      "@id": "https://hotelnavyaheights.com/#website",
+      "url": "https://hotelnavyaheights.com/",
       "name": "Gagatoto",
       "inLanguage": "id-ID",
       "description": "Halaman resmi Gagatoto untuk daftar dan login."
     },
     {
       "@type": "Organization",
-      "@id": "https://hotelnarison.com/#organization",
+      "@id": "https://hotelnavyaheights.com/#organization",
       "name": "Gagatoto",
-      "url": "https://hotelnarison.com/",
-      "logo": "https://hotelnarison.com/logo.png"
+      "url": "https://hotelnavyaheights.com/",
+      "logo": "https://hotelnavyaheights.com/logo.png"
     },
     {
       "@type": "FAQPage",
-      "@id": "https://hotelnarison.com/#faq",
+      "@id": "https://hotelnavyaheights.com/#faq",
       "mainEntity": [
         {
           "@type": "Question",
           "name": "Di mana tautan resmi daftar dan login Gagatoto?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tautan resmi tersedia pada tombol Daftar dan Login di halaman ini."
+            "text": "Tautan resmi tersedia pada tombol Daftar dan Login di halaman ini, yang langsung menuju halaman pendaftaran resmi."
           }
         },
         {
@@ -103,336 +103,439 @@
 
 <style>
 :root{
-  --paper:#faf8f5;
-  --paper-2:#f2eee8;
-  --ink:#1c1917;
-  --ink-soft:#57534e;
-  --accent:#c2410c;
-  --accent-soft:#fdf1e9;
-  --rule:#e3ddd4;
-  --max:1080px;
-  --serif:Georgia,"Times New Roman",Times,serif;
-  --sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --bg:#FFFDF5;
+  --ink:#0A0A0A;
+  --lime:#C8FF00;
+  --orange:#FF4D00;
+  --white:#FFFFFF;
+  --soft:#F3F1E7;
+  --max:1120px;
+  --bd:3px solid #0A0A0A;
+  --sh:6px 6px 0 #0A0A0A;
+  --sh-sm:4px 4px 0 #0A0A0A;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
   margin:0;
-  background:var(--paper);
+  background:var(--bg);
   color:var(--ink);
-  font-family:var(--sans);
-  font-size:16.5px;
-  line-height:1.75;
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  font-size:16px;
+  font-weight:500;
+  line-height:1.65;
   -webkit-font-smoothing:antialiased;
 }
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 h1,h2,h3{
-  font-family:var(--serif);
-  font-weight:400;
-  line-height:1.2;
-  letter-spacing:-.015em;
-  margin:0 0 14px;
+  font-weight:900;
+  line-height:1.05;
+  letter-spacing:-.035em;
+  margin:0 0 16px;
 }
 p{margin:0 0 16px}
-em{font-style:italic}
-.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
-.muted{color:var(--ink-soft)}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 22px}
+.muted{color:#57534e}
 
 .skip{
-  position:absolute;left:-9999px;top:0;z-index:200;
-  background:var(--ink);color:var(--paper);
-  padding:10px 18px;font-size:.9rem;
+  position:absolute;left:-9999px;top:0;z-index:300;
+  background:var(--lime);color:var(--ink);
+  border:var(--bd);padding:10px 18px;font-weight:800;
 }
-.skip:focus{left:0}
+.skip:focus{left:12px;top:12px}
 
 /* ================= HEADER ================= */
 .site-header{
-  position:sticky;top:0;z-index:60;
-  background:rgba(250,248,245,.92);
-  backdrop-filter:blur(8px);
-  border-bottom:1px solid var(--rule);
+  position:sticky;top:0;z-index:80;
+  background:var(--bg);
+  border-bottom:var(--bd);
 }
 .header-inner{
   display:flex;align-items:center;justify-content:space-between;
-  gap:20px;min-height:72px;
+  gap:18px;min-height:74px;
 }
-.brand{display:flex;align-items:baseline;gap:10px}
+.brand{
+  display:flex;align-items:center;gap:10px;
+  font-weight:900;font-size:1.2rem;letter-spacing:-.03em;
+}
 .brand-mark{
-  font-family:var(--serif);font-size:1.5rem;line-height:1;
-  color:var(--accent);
-}
-.brand-name{
-  font-family:var(--serif);font-size:1.28rem;
-  letter-spacing:-.02em;
+  width:40px;height:40px;
+  background:var(--ink);color:var(--lime);
+  border:var(--bd);
+  display:grid;place-items:center;
+  font-weight:900;font-size:1.15rem;
+  box-shadow:var(--sh-sm);
 }
 
-.nav{display:flex;align-items:center;gap:28px}
+.nav{display:flex;align-items:center;gap:26px}
 .nav a{
-  font-size:.9rem;color:var(--ink-soft);
-  padding-bottom:2px;border-bottom:1px solid transparent;
-  transition:color .2s,border-color .2s;
+  font-size:.86rem;font-weight:800;
+  text-transform:uppercase;letter-spacing:.06em;
+  padding-bottom:3px;border-bottom:3px solid transparent;
+  transition:border-color .15s;
 }
-.nav a:hover,.nav a:focus{color:var(--ink);border-color:var(--accent)}
+.nav a:hover,.nav a:focus{border-color:var(--orange)}
 
-.header-cta{display:flex;align-items:center;gap:18px}
-.link-login{
-  font-size:.9rem;color:var(--ink-soft);
-  border-bottom:1px solid var(--rule);
-  transition:color .2s,border-color .2s;
-}
-.link-login:hover{color:var(--accent);border-color:var(--accent)}
+.header-cta{display:flex;align-items:center;gap:10px}
 
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  font-family:var(--sans);font-size:.92rem;font-weight:600;
-  padding:12px 24px;border:1px solid var(--ink);
-  background:var(--ink);color:var(--paper);
+  font-family:inherit;font-size:.84rem;font-weight:900;
+  text-transform:uppercase;letter-spacing:.06em;
+  padding:12px 22px;
+  border:var(--bd);
+  background:var(--lime);color:var(--ink);
+  box-shadow:var(--sh-sm);
   cursor:pointer;white-space:nowrap;
-  transition:background .2s,color .2s,border-color .2s,transform .15s;
+  transition:transform .12s, box-shadow .12s, background .15s;
 }
-.btn:hover{background:var(--accent);border-color:var(--accent)}
-.btn:active{transform:translateY(1px)}
-.btn-lg{padding:15px 32px;font-size:.98rem}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn-orange{background:var(--orange);color:#fff}
+.btn-white{background:var(--white);color:var(--ink)}
+.btn-lg{padding:16px 30px;font-size:.92rem}
 .btn-block{width:100%}
-.btn-outline{
-  background:transparent;color:var(--ink);border-color:var(--ink);
-}
-.btn-outline:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 
 .menu-toggle{
-  display:none;background:transparent;border:1px solid var(--rule);
+  display:none;background:var(--white);border:var(--bd);
   color:var(--ink);font-size:1.05rem;line-height:1;
-  padding:9px 12px;cursor:pointer;
+  padding:9px 12px;cursor:pointer;box-shadow:var(--sh-sm);
 }
 
 /* ================= HERO ================= */
 .hero{
-  padding:84px 0 72px;
-  border-bottom:1px solid var(--rule);
+  padding:70px 0 0;
+  border-bottom:var(--bd);
+  position:relative;
+  overflow:hidden;
 }
 .hero-grid{
-  display:grid;
-  grid-template-columns:1.55fr .85fr;
-  gap:56px;
-  align-items:start;
+  display:grid;grid-template-columns:1.25fr .75fr;
+  gap:44px;align-items:start;padding-bottom:56px;
 }
-.kicker{
-  font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;
-  color:var(--accent);font-weight:700;margin-bottom:20px;
+.sticker{
+  display:inline-block;
+  background:var(--orange);color:#fff;
+  border:var(--bd);box-shadow:var(--sh-sm);
+  font-size:.74rem;font-weight:900;
+  text-transform:uppercase;letter-spacing:.1em;
+  padding:7px 16px;margin-bottom:24px;
+  transform:rotate(-2deg);
 }
 .hero h1{
-  font-size:clamp(2.1rem,5.2vw,3.3rem);
+  font-size:clamp(2.3rem,6vw,4rem);
   margin-bottom:22px;
 }
-.hero h1 em{
-  font-style:italic;color:var(--accent);
+.hero h1 .hl{
+  background:var(--lime);
+  border:var(--bd);
+  padding:0 10px;
+  display:inline-block;
+  box-shadow:var(--sh-sm);
+  transform:rotate(-1deg);
 }
-.lead{
-  font-size:1.06rem;color:var(--ink-soft);
-  max-width:52ch;margin-bottom:30px;
+.hero-lead{
+  font-size:1.05rem;color:#3f3f46;
+  max-width:50ch;margin-bottom:30px;
 }
 .hero-actions{
-  display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px;
+  display:flex;flex-wrap:wrap;gap:14px;margin-bottom:26px;
 }
-.hero-foot{
-  font-size:.85rem;color:var(--ink-soft);
-  padding-top:18px;border-top:1px solid var(--rule);
-  max-width:52ch;
+.hero-points{
+  display:flex;flex-wrap:wrap;gap:10px 24px;
+  font-size:.84rem;font-weight:700;
+  text-transform:uppercase;letter-spacing:.05em;
+}
+.hero-points li{display:flex;align-items:center;gap:8px}
+.tick{
+  width:20px;height:20px;flex:0 0 auto;
+  background:var(--lime);border:2px solid var(--ink);
+  display:grid;place-items:center;
+  font-size:.65rem;font-weight:900;
 }
 
-/* Daftar isi di samping hero */
-.toc{
-  border-top:2px solid var(--ink);
-  padding-top:16px;
+/* Kartu aksi di hero */
+.action-box{
+  background:var(--white);
+  border:var(--bd);
+  box-shadow:var(--sh);
+  padding:26px;
 }
-.toc h2{
-  font-family:var(--sans);font-size:.72rem;font-weight:700;
-  letter-spacing:.18em;text-transform:uppercase;
-  color:var(--ink-soft);margin-bottom:18px;
+.action-box h2{
+  font-size:1.15rem;margin-bottom:6px;
 }
-.toc ol{
-  list-style:none;margin:0;padding:0;
-  counter-reset:toc;
+.action-box .sub{
+  font-size:.86rem;color:#57534e;margin-bottom:20px;
 }
-.toc li{
-  counter-increment:toc;
-  border-bottom:1px solid var(--rule);
+.action-box .btn{margin-bottom:12px}
+.action-box .btn:last-of-type{margin-bottom:0}
+.mini-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:10px;margin-top:20px;padding-top:20px;
+  border-top:2px dashed var(--ink);
 }
-.toc li:last-child{border-bottom:none}
-.toc a{
-  display:flex;gap:14px;align-items:baseline;
-  padding:12px 0;font-size:.94rem;
-  transition:color .2s,padding-left .2s;
+.mini-stats div{text-align:center}
+.mini-stats b{
+  display:block;font-size:1.05rem;font-weight:900;
+  letter-spacing:-.02em;
 }
-.toc a::before{
-  content:counter(toc,decimal-leading-zero);
-  font-family:var(--serif);font-size:.82rem;
-  color:var(--accent);flex:0 0 auto;
+.mini-stats small{
+  font-size:.68rem;font-weight:700;
+  .mini-stats small{
+  font-size:.68rem;font-weight:700;
+  text-transform:uppercase;letter-spacing:.06em;color:#57534e;
 }
-.toc a:hover{color:var(--accent);padding-left:6px}
+
+/* ================= TICKER BAR ================= */
+.ticker{
+  background:var(--ink);color:var(--lime);
+  border-top:var(--bd);border-bottom:var(--bd);
+  overflow:hidden;padding:14px 0;
+}
+.ticker-track{
+  display:flex;gap:44px;white-space:nowrap;
+  font-size:.82rem;font-weight:900;
+  text-transform:uppercase;letter-spacing:.14em;
+  animation:slide 26s linear infinite;
+  width:max-content;
+}
+.ticker-track span{display:inline-flex;align-items:center;gap:44px}
+.ticker-track span::after{content:"◆";color:var(--orange)}
+@keyframes slide{
+  from{transform:translateX(0)}
+  to{transform:translateX(-50%)}
+}
 
 /* ================= SECTION ================= */
-section{padding:80px 0;border-bottom:1px solid var(--rule)}
-section:last-of-type{border-bottom:none}
+section{padding:76px 0}
+.sec-head{max-width:660px;margin-bottom:44px}
+.sec-tag{
+  display:inline-block;
+  background:var(--lime);border:var(--bd);
+  font-size:.72rem;font-weight:900;
+  text-transform:uppercase;letter-spacing:.1em;
+  padding:5px 14px;margin-bottom:18px;
+  box-shadow:var(--sh-sm);
+}
+.sec-head h2{font-size:clamp(1.7rem,3.6vw,2.5rem)}
+.sec-head p{color:#3f3f46;margin:0}
 
-.sec-head{
-  display:grid;grid-template-columns:auto 1fr;gap:28px;
-  align-items:baseline;margin-bottom:44px;
+/* ================= KARTU GRID ================= */
+.cards{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
 }
-.sec-num{
-  font-family:var(--serif);font-size:2.4rem;line-height:1;
-  color:var(--rule);
+.card{
+  background:var(--white);
+  border:var(--bd);
+  box-shadow:var(--sh);
+  padding:26px;
+  transition:transform .15s, box-shadow .15s;
 }
-.sec-head h2{font-size:clamp(1.5rem,3.2vw,2.1rem);margin-bottom:8px}
-.sec-head p{color:var(--ink-soft);margin:0;max-width:58ch}
-
-/* ================= DAFTAR BERBUTIR (bukan kartu) ================= */
-.list-rows{border-top:1px solid var(--rule)}
-.row{
-  display:grid;grid-template-columns:56px 1fr 1.4fr;
-  gap:24px;padding:26px 0;
-  border-bottom:1px solid var(--rule);
-  align-items:start;
+.card:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--ink)}
+.card .num{
+  width:42px;height:42px;
+  background:var(--ink);color:var(--lime);
+  display:grid;place-items:center;
+  font-weight:900;font-size:1rem;
+  margin-bottom:16px;
 }
-.row-num{
-  font-family:var(--serif);font-size:1.15rem;color:var(--accent);
-}
-.row h3{
-  font-size:1.08rem;margin:0;
-}
-.row p{
-  margin:0;font-size:.94rem;color:var(--ink-soft);
-}
+.card h3{font-size:1.05rem;margin-bottom:8px}
+.card p{font-size:.92rem;color:#3f3f46;margin:0}
+.card.accent{background:var(--lime)}
+.card.accent .num{background:var(--ink);color:var(--lime)}
+.card.accent p{color:#1c1917}
 
 /* ================= LANGKAH ================= */
-.steps-grid{
-  display:grid;grid-template-columns:repeat(3,1fr);gap:0;
-  border-top:1px solid var(--rule);
-  border-bottom:1px solid var(--rule);
+.steps{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
+  counter-reset:st;
 }
 .step{
-  padding:32px 26px 34px;
-  border-right:1px solid var(--rule);
+  background:var(--white);border:var(--bd);
+  box-shadow:var(--sh);padding:26px;position:relative;
 }
-.step:last-child{border-right:none}
-.step-num{
-  font-family:var(--serif);font-size:2.2rem;line-height:1;
-  color:var(--accent);display:block;margin-bottom:16px;
+.step::before{
+  counter-increment:st;content:"0" counter(st);
+  position:absolute;top:-18px;left:22px;
+  background:var(--orange);color:#fff;
+  border:var(--bd);
+  font-size:.82rem;font-weight:900;
+  letter-spacing:.06em;
+  padding:5px 12px;
 }
-.step h3{font-size:1.05rem;margin-bottom:10px}
-.step p{font-size:.93rem;color:var(--ink-soft);margin:0}
+.step h3{
+  font-size:1.02rem;margin:16px 0 8px;
+}
+.step p{font-size:.92rem;color:#3f3f46;margin:0}
 
-/* ================= KUTIPAN / CTA ================= */
-.pull{
-  padding:76px 0;
-  background:var(--paper-2);
-  border-top:1px solid var(--rule);
-  border-bottom:1px solid var(--rule);
+/* ================= BLOK CTA ================= */
+.cta-block{
+  background:var(--ink);color:#fff;
+  border:var(--bd);
+  box-shadow:var(--sh);
+  padding:52px 34px;
   text-align:center;
+  position:relative;
+  overflow:hidden;
 }
-.pull blockquote{
-  font-family:var(--serif);font-size:clamp(1.35rem,3.4vw,2.05rem);
-  line-height:1.35;max-width:24ch;margin:0 auto 28px;
-  letter-spacing:-.015em;
+.cta-block::after{
+  content:"";position:absolute;
+  width:260px;height:260px;border-radius:50%;
+  background:var(--lime);opacity:.14;
+  right:-90px;top:-90px;
 }
-.pull blockquote em{color:var(--accent)}
-.pull .btn{margin:0 5px 10px}
+.cta-block h2{
+  font-size:clamp(1.7rem,3.6vw,2.5rem);
+  margin-bottom:12px;position:relative;
+}
+.cta-block h2 .hl{
+  background:var(--lime);color:var(--ink);
+  padding:0 10px;display:inline-block;
+}
+.cta-block p{
+  color:#d4d4d8;max-width:52ch;margin:0 auto 26px;
+  position:relative;
+}
+.cta-actions{
+  display:flex;justify-content:center;flex-wrap:wrap;
+  gap:14px;position:relative;
+}
 
 /* ================= FAQ ================= */
-.faq{max-width:780px;margin:0 auto;border-top:1px solid var(--rule)}
-.faq details{border-bottom:1px solid var(--rule)}
+.faq{
+  max-width:820px;display:grid;gap:14px;
+}
+.faq details{
+  background:var(--white);
+  border:var(--bd);
+  box-shadow:var(--sh-sm);
+  transition:box-shadow .15s, transform .15s;
+}
+.faq details[open]{
+  box-shadow:var(--sh);
+  transform:translate(-2px,-2px);
+}
 .faq summary{
   cursor:pointer;list-style:none;
-  padding:22px 0;font-family:var(--serif);
-  font-size:1.06rem;line-height:1.4;
-  display:flex;justify-content:space-between;gap:20px;align-items:flex-start;
-  transition:color .2s;
+  padding:18px 22px;
+  font-weight:900;font-size:.98rem;
+  letter-spacing:-.01em;
+  display:flex;justify-content:space-between;
+  align-items:center;gap:16px;
 }
-.faq summary:hover{color:var(--accent)}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{
-  content:"+";font-family:var(--sans);font-size:1.2rem;
-  color:var(--accent);flex:0 0 auto;line-height:1.2;
-  transition:transform .2s;
+  content:"+";
+  background:var(--lime);border:2px solid var(--ink);
+  width:26px;height:26px;flex:0 0 auto;
+  display:grid;place-items:center;
+  font-size:1rem;font-weight:900;
+  transition:transform .15s;
 }
-.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details[open] summary::after{
+  transform:rotate(45deg);
+  background:var(--orange);color:#fff;
+}
 .faq .answer{
-  padding:0 0 24px;font-size:.95rem;color:var(--ink-soft);
-  max-width:62ch;
+  padding:0 22px 20px;
+  font-size:.93rem;color:#3f3f46;
+  border-top:2px dashed var(--ink);
+  margin-top:0;padding-top:16px;
 }
 
 /* ================= CATATAN ================= */
-.note{
-  max-width:780px;margin:0 auto;
-  border-left:3px solid var(--accent);
-  padding:4px 0 4px 22px;
-  font-size:.88rem;color:var(--ink-soft);
+.notice{
+  max-width:820px;
+  background:var(--soft);
+  border:var(--bd);
+  border-left:10px solid var(--orange);
+  padding:20px 24px;
+  font-size:.86rem;color:#3f3f46;
 }
-.note strong{color:var(--ink)}
+.notice strong{color:var(--ink)}
 
 /* ================= FOOTER ================= */
 .site-footer{
-  background:var(--ink);color:#d6d3d1;
-  padding:56px 0 30px;font-size:.9rem;
+  background:var(--ink);color:#d4d4d8;
+  border-top:var(--bd);
+  padding:52px 0 26px;
+  font-size:.9rem;
 }
-.footer-top{
-  display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px;
-  padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.12);
+.footer-grid{
+  display:grid;grid-template-columns:1.5fr 1fr 1fr;
+  gap:36px;padding-bottom:32px;
+  border-bottom:2px solid rgba(255,255,255,.16);
 }
-.site-footer .brand-name{color:var(--paper)}
-.site-footer .brand-mark{color:#f97316}
-.footer-top p{color:#a8a29e;max-width:38ch;font-size:.88rem;margin:14px 0 0}
-.footer-top h4{
-  font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;
-  color:#a8a29e;margin:0 0 16px;font-weight:700;
+.site-footer .brand{color:#fff}
+.site-footer .brand-mark{
+  background:var(--lime);color:var(--ink);
+  box-shadow:4px 4px 0 var(--orange);
 }
-.footer-top ul{list-style:none;margin:0;padding:0;display:grid;gap:11px}
-.footer-top a{color:#d6d3d1;transition:color .2s}
-.footer-top a:hover{color:#f97316}
-.footer-bottom{
-  padding-top:22px;display:flex;flex-wrap:wrap;gap:10px;
-  justify-content:space-between;color:#78716c;font-size:.82rem;
+.footer-grid p{
+  color:#a1a1aa;max-width:38ch;
+  font-size:.87rem;margin:16px 0 0;
 }
+.footer-grid h4{
+  font-size:.72rem;font-weight:900;
+  text-transform:uppercase;letter-spacing:.14em;
+  color:var(--lime);margin:0 0 16px;
+}
+.footer-grid ul{display:grid;gap:11px}
+.footer-grid a{transition:color .15s}
+.footer-grid a:hover{color:var(--lime)}
 .age-mark{
-  display:inline-block;border:1px solid rgba(255,255,255,.25);
-  border-radius:999px;padding:3px 13px;font-size:.75rem;
-  font-weight:700;color:#f97316;margin-top:16px;
+  display:inline-block;
+  background:var(--orange);color:#fff;
+  border:2px solid #fff;
+  font-size:.72rem;font-weight:900;
+  letter-spacing:.06em;
+  padding:4px 13px;margin-top:16px;
+}
+.footer-bottom{
+  padding-top:22px;
+  display:flex;flex-wrap:wrap;gap:10px;
+  justify-content:space-between;
+  color:#71717a;font-size:.82rem;
 }
 
 /* ================= RESPONSIVE ================= */
 @media (max-width:960px){
-  .hero-grid{grid-template-columns:1fr;gap:44px}
-  .steps-grid{grid-template-columns:1fr}
-  .step{border-right:none;border-bottom:1px solid var(--rule)}
-  .step:last-child{border-bottom:none}
-  .footer-top{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .cards,.steps{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
 }
 @media (max-width:700px){
-  body{font-size:16px}
   .nav{
-    position:absolute;top:72px;left:0;right:0;
-    background:var(--paper);border-bottom:1px solid var(--rule);
+    position:absolute;top:74px;left:0;right:0;
+    background:var(--bg);
+    border-bottom:var(--bd);
     flex-direction:column;align-items:stretch;gap:0;
-    padding:6px 24px 16px;display:none;
+    padding:6px 22px 16px;display:none;
   }
   .nav.open{display:flex}
-  .nav a{padding:14px 0;border-bottom:1px solid var(--rule);font-size:1rem}
+  .nav a{
+    padding:14px 0;font-size:.95rem;
+    border-bottom:2px solid var(--ink);
+  }
+  .nav a:last-child{border-bottom:none}
   .menu-toggle{display:block}
-  .header-cta .link-login{display:none}
-  .hero{padding:56px 0 52px}
+  .header-cta .btn-white{display:none}
+  .cards,.steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding:52px 0 0}
+  .hero-grid{padding-bottom:44px}
   section{padding:56px 0}
-  .sec-head{grid-template-columns:1fr;gap:10px;margin-bottom:32px}
-  .sec-num{font-size:1.6rem}
-  .row{grid-template-columns:1fr;gap:8px;padding:22px 0}
-  .row-num{font-size:.95rem}
   .hero-actions .btn{width:100%}
-  .footer-top{grid-template-columns:1fr}
-  .pull{padding:56px 0}
+  .cta-block{padding:40px 22px}
+  .cta-actions .btn{width:100%}
+  .mini-stats{grid-template-columns:1fr 1fr}
 }
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important}
   html{scroll-behavior:auto}
+  .ticker-track{animation:none}
 }
 </style>
 </head>
@@ -445,7 +548,7 @@ section:last-of-type{border-bottom:none}
   <div class="wrap header-inner">
     <a class="brand" href="/" aria-label="Gagatoto - Beranda">
       <span class="brand-mark" aria-hidden="true">G</span>
-      <span class="brand-name">Gagatoto</span>
+      <span>GAGATOTO</span>
     </a>
 
     <nav class="nav" id="nav" aria-label="Navigasi utama">
@@ -456,8 +559,8 @@ section:last-of-type{border-bottom:none}
     </nav>
 
     <div class="header-cta">
-      <a class="link-login" href="https://link3.dewi67.net/register?ref=V44FMP2B" rel="noopener">Login</a>
-      <a class="btn" href="https://link3.dewi67.net/register?ref=V44FMP2B" rel="noopener">Daftar</a>
+      <a class="btn btn-white" href="https://link3.dewi67.net/register" rel="noopener">Login</a>
+      <a class="btn" href="https://link3.dewi67.net/register" rel="noopener">Daftar</a>
       <button class="menu-toggle" id="menuToggle" type="button"
               aria-label="Buka menu" aria-expanded="false" aria-controls="nav">☰</button>
     </div>
@@ -470,164 +573,176 @@ section:last-of-type{border-bottom:none}
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap hero-grid">
       <div>
-        <p class="kicker">Halaman Resmi · Gagatoto</p>
+        <span class="sticker">Halaman Resmi</span>
 
         <h1 id="hero-title">
-          Daftar dan login <em>tanpa</em> berbelit.
+          Daftar &amp; Login<br>
+          <span class="hl">Gagatoto</span><br>
+          Langsung Satu Klik.
         </h1>
 
-        <p class="lead">
-          Satu halaman yang mengarahkan Anda langsung ke pendaftaran dan login Gagatoto.
-          Tanpa popup, tanpa tautan berlapis, dan tetap nyaman dibaca dari layar sekecil apa pun.
+        <p class="hero-lead">
+          Tekan tombol di bawah dan Anda langsung diarahkan ke halaman pendaftaran resmi.
+          Tanpa popup, tanpa tautan berlapis, dan tetap ringan dibuka dari ponsel.
         </p>
 
         <div class="hero-actions">
-          <a class="btn btn-lg" href="https://link3.dewi67.net/register?ref=V44FMP2B" rel="noopener">Daftar Sekarang →</a>
-          <a class="btn btn-outline btn-lg" href="https://link3.dewi67.net/register?ref=V44FMP2B" rel="noopener">Login Member</a>
+          <a class="btn btn-orange btn-lg" href="https://link3.dewi67.net/register" rel="noopener">Daftar Sekarang →</a>
+          <a class="btn btn-lg" href="https://link3.dewi67.net/register" rel="noopener">Login Member</a>
         </div>
 
-        <p class="hero-foot">
-          Halaman ini terbuka gratis kapan saja. Layanan diperuntukkan bagi pengguna berusia 18 tahun ke atas.
-        </p>
+        <ul class="hero-points">
+          <li><span class="tick" aria-hidden="true">✓</span> Akses 24 jam</li>
+          <li><span class="tick" aria-hidden="true">✓</span> Mobile friendly</li>
+          <li><span class="tick" aria-hidden="true">✓</span> Khusus 18+</li>
+        </ul>
       </div>
 
-      <aside class="toc" aria-label="Daftar isi halaman">
-        <h2>Daftar Isi</h2>
-        <ol>
-          <li><a href="#tentang">Tentang halaman ini</a></li>
-          <li><a href="#keunggulan">Keunggulan</a></li>
-          <li><a href="#langkah">Tiga langkah daftar</a></li>
-          <li><a href="#faq">Pertanyaan umum</a></li>
-        </ol>
+      <aside class="action-box" aria-label="Akses cepat">
+        <h2>Akses Cepat</h2>
+        <p class="sub">Pilih salah satu tombol di bawah ini.</p>
+
+        <a class="btn btn-orange btn-block btn-lg" href="https://link3.dewi67.net/register" rel="noopener">Daftar Akun</a>
+        <a class="btn btn-white btn-block btn-lg" href="https://link3.dewi67.net/register" rel="noopener">Masuk ke Akun</a>
+
+        <div class="mini-stats">
+          <div><b>24/7</b><small>Akses</small></div>
+          <div><b>3</b><small>Langkah</small></div>
+          <div><b>18+</b><small>Usia</small></div>
+        </div>
       </aside>
     </div>
   </section>
 
-  <!-- ================= 01 TENTANG ================= -->
+  <!-- ================= TICKER ================= -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Gagatoto</span>
+      <span>Daftar Mudah</span>
+      <span>Login Cepat</span>
+      <span>Akses 24 Jam</span>
+      <span>Mobile Friendly</span>
+      <span>Khusus 18+</span>
+      <span>Gagatoto</span>
+      <span>Daftar Mudah</span>
+      <span>Login Cepat</span>
+      <span>Akses 24 Jam</span>
+      <span>Mobile Friendly</span>
+      <span>Khusus 18+</span>
+    </div>
+  </div>
+
+  <!-- ================= TENTANG ================= -->
   <section id="tentang" aria-labelledby="tentang-title">
     <div class="wrap">
       <div class="sec-head">
-        <span class="sec-num" aria-hidden="true">01</span>
-        <div>
-          <h2 id="tentang-title">Tentang Halaman Ini</h2>
-          <p>Halaman informasi resmi yang membantu Anda menemukan tautan daftar dan login Gagatoto dengan cepat.</p>
-        </div>
+        <span class="sec-tag">Tentang</span>
+        <h2 id="tentang-title">Satu Halaman, Semua Jelas</h2>
+        <p>Halaman informasi resmi yang membantu Anda menemukan tautan daftar dan login Gagatoto tanpa harus mencari.</p>
       </div>
 
-      <div class="list-rows">
-        <article class="row">
-          <span class="row-num" aria-hidden="true">i</span>
-          <h3>Fungsi halaman</h3>
-          <p>Menjadi titik masuk yang jelas menuju halaman resmi pendaftaran dan login Gagatoto.</p>
+      <div class="cards">
+        <article class="card accent">
+          <div class="num" aria-hidden="true">01</div>
+          <h3>Halaman Ringan</h3>
+          <p>Tanpa gambar berat dan tanpa skrip berlebih, halaman tetap cepat dimuat meski koneksi sedang lambat.</p>
         </article>
-        <article class="row">
-          <span class="row-num" aria-hidden="true">ii</span>
-          <h3>Cara kerja</h3>
-          <p>Setiap tombol <em>Daftar</em> dan <em>Login</em> mengarah langsung ke tautan resmi tanpa perantara.</p>
+        <article class="card">
+          <div class="num" aria-hidden="true">02</div>
+          <h3>Responsif</h3>
+          <p>Tata letak menyesuaikan layar ponsel, tablet, dan desktop tanpa perlu membesarkan halaman.</p>
         </article>
-        <article class="row">
-          <span class="row-num" aria-hidden="true">iii</span>
-          <h3>Untuk siapa</h3>
-          <p>Pengguna berusia 18 tahun ke atas yang ingin mengakses layanan lewat ponsel maupun komputer.</p>
+        <article class="card">
+          <div class="num" aria-hidden="true">03</div>
+          <h3>Tautan Jelas</h3>
+          <p>Tombol Daftar dan Login ditempatkan di beberapa titik agar mudah dijangkau kapan saja.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- ================= 02 KEUNGGULAN ================= -->
-  <section id="keunggulan" aria-labelledby="keunggulan-title">
+  <!-- ================= KEUNGGULAN ================= -->
+  <section id="keunggulan" aria-labelledby="keunggulan-title"
+           style="background:var(--soft);border-top:var(--bd);border-bottom:var(--bd);">
     <div class="wrap">
       <div class="sec-head">
-        <span class="sec-num" aria-hidden="true">02</span>
-        <div>
-          <h2 id="keunggulan-title">Keunggulan</h2>
-          <p>Empat hal yang membuat halaman ini nyaman dipakai sehari-hari.</p>
-        </div>
+        <span class="sec-tag">Keunggulan</span>
+        <h2 id="keunggulan-title">Kenapa Halaman Ini Nyaman Dipakai</h2>
+        <p>Dirancang sederhana agar Anda langsung menemukan yang dicari.</p>
       </div>
 
-      <div class="list-rows">
-        <article class="row">
-          <span class="row-num" aria-hidden="true">01</span>
-          <h3>Ringan dimuat</h3>
-          <p>Tanpa gambar berat dan tanpa skrip berlebih, halaman tetap cepat meski koneksi sedang lambat.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="num" aria-hidden="true">✓</div>
+          <h3>Struktur Rapi</h3>
+          <p>Konten tersusun jelas dari atas ke bawah, mudah dibaca di layar kecil sekalipun.</p>
         </article>
-        <article class="row">
-          <span class="row-num" aria-hidden="true">02</span>
-          <h3>Terbaca jelas</h3>
-          <p>Tipografi serif dan jarak baris yang lega membuat teks nyaman dibaca di layar kecil sekalipun.</p>
+        <article class="card">
+          <div class="num" aria-hidden="true">→</div>
+          <h3>Tautan Terarah</h3>
+          <p>Semua tombol mengarah langsung ke halaman resmi pendaftaran Gagatoto.</p>
         </article>
-        <article class="row">
-          <span class="row-num" aria-hidden="true">03</span>
-          <h3>Tombol mudah dijangkau</h3>
-          <p>Tautan daftar dan login ditempatkan di beberapa titik agar tidak perlu menggulir jauh.</p>
-        </article>
-        <article class="row">
-          <span class="row-num" aria-hidden="true">04</span>
-          <h3>Tanpa gangguan</h3>
-          <p>Tidak ada popup, tidak ada redirect otomatis, tidak ada bunyi atau video yang mengganggu.</p>
+        <article class="card">
+          <div class="num" aria-hidden="true">?</div>
+          <h3>FAQ Lengkap</h3>
+          <p>Pertanyaan umum seputar pendaftaran dijawab singkat dan mudah dipahami.</p>
         </article>
       </div>
     </div>
   </section>
-
-  <!-- ================= 03 LANGKAH ================= -->
+  <!-- ================= LANGKAH ================= -->
   <section id="langkah" aria-labelledby="langkah-title">
     <div class="wrap">
       <div class="sec-head">
-        <span class="sec-num" aria-hidden="true">03</span>
-        <div>
-          <h2 id="langkah-title">Tiga Langkah Daftar</h2>
-          <p>Ikuti urutan berikut untuk membuat akun baru.</p>
-        </div>
+        <span class="sec-tag">Langkah</span>
+        <h2 id="langkah-title">Cara Daftar dalam 3 Langkah</h2>
+        <p>Ikuti urutan berikut untuk membuat akun baru.</p>
       </div>
 
-      <div class="steps-grid">
+      <div class="steps">
         <article class="step">
-          <span class="step-num" aria-hidden="true">1</span>
-          <h3>Klik tombol Daftar</h3>
+          <h3>Klik Tombol Daftar</h3>
           <p>Tekan tombol <strong>Daftar</strong> di halaman ini untuk membuka formulir pendaftaran resmi.</p>
         </article>
         <article class="step">
-          <span class="step-num" aria-hidden="true">2</span>
-          <h3>Lengkapi data</h3>
+          <h3>Lengkapi Data</h3>
           <p>Isi data yang diminta pada formulir, lalu periksa kembali penulisannya sebelum dikirim.</p>
         </article>
         <article class="step">
-          <span class="step-num" aria-hidden="true">3</span>
-          <h3>Selesai dan login</h3>
+          <h3>Selesai &amp; Login</h3>
           <p>Setelah pendaftaran berhasil, gunakan menu <strong>Login</strong> untuk masuk ke akun Anda.</p>
         </article>
       </div>
     </div>
   </section>
-  <!-- ================= KUTIPAN / CTA ================= -->
-  <section class="pull" aria-labelledby="pull-title">
+
+  <!-- ================= CTA BLOK ================= -->
+  <section aria-labelledby="cta-title" style="padding-top:0">
     <div class="wrap">
-      <blockquote id="pull-title">
-        Satu halaman, dua tombol, <em>selesai</em>.
-      </blockquote>
-      <div>
-        <a class="btn btn-lg" href="https://link3.dewi67.net/register?ref=V44FMP2B" rel="noopener">Daftar Sekarang →</a>
-        <a class="btn btn-outline btn-lg" href="https://link3.dewi67.net/register?ref=V44FMP2B" rel="noopener">Login Member</a>
+      <div class="cta-block">
+        <h2 id="cta-title">Siap <span class="hl">Memulai</span>?</h2>
+        <p>Akses halaman resmi Gagatoto sekarang juga melalui tombol di bawah ini.</p>
+        <div class="cta-actions">
+          <a class="btn btn-orange btn-lg" href="https://link3.dewi67.net/register" rel="noopener">Daftar Sekarang →</a>
+          <a class="btn btn-lg" href="https://link3.dewi67.net/register" rel="noopener">Login Member</a>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ================= 04 FAQ ================= -->
-  <section id="faq" aria-labelledby="faq-title">
+  <!-- ================= FAQ ================= -->
+  <section id="faq" aria-labelledby="faq-title" style="padding-top:0">
     <div class="wrap">
       <div class="sec-head">
-        <span class="sec-num" aria-hidden="true">04</span>
-        <div>
-          <h2 id="faq-title">Pertanyaan Umum</h2>
-          <p>Jawaban singkat untuk pertanyaan yang paling sering muncul.</p>
-        </div>
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faq-title">Pertanyaan yang Sering Diajukan</h2>
+        <p>Jawaban singkat untuk pertanyaan yang paling umum.</p>
       </div>
 
       <div class="faq">
         <details open>
           <summary>Di mana tautan resmi daftar dan login Gagatoto?</summary>
-          <div class="answer">Tautan resmi tersedia pada tombol <strong>Daftar</strong> dan <strong>Login</strong> di halaman ini.</div>
+          <div class="answer">Tautan resmi tersedia pada tombol <strong>Daftar</strong> dan <strong>Login</strong> di halaman ini, yang langsung menuju halaman pendaftaran resmi.</div>
         </details>
 
         <details>
@@ -654,10 +769,10 @@ section:last-of-type{border-bottom:none}
   </section>
 
   <!-- ================= CATATAN ================= -->
-  <section aria-labelledby="note-title" style="padding-top:0">
+  <section aria-labelledby="notice-title" style="padding-top:0">
     <div class="wrap">
-      <div class="note">
-        <strong id="note-title">Catatan:</strong>
+      <div class="notice">
+        <strong id="notice-title">Catatan:</strong>
         Halaman ini merupakan halaman informasi dan pengarah resmi. Pastikan Anda berusia minimal
         18 tahun sebelum menggunakan layanan. Semua tombol <em>Daftar</em> dan <em>Login</em>
         mengarah ke tautan resmi Gagatoto.
@@ -670,11 +785,11 @@ section:last-of-type{border-bottom:none}
 <!-- ================= FOOTER ================= -->
 <footer class="site-footer">
   <div class="wrap">
-    <div class="footer-top">
+    <div class="footer-grid">
       <div>
         <div class="brand">
           <span class="brand-mark" aria-hidden="true">G</span>
-          <span class="brand-name">Gagatoto</span>
+          <span>GAGATOTO</span>
         </div>
         <p>Halaman informasi resmi untuk akses pendaftaran dan login Gagatoto.</p>
         <span class="age-mark">18+</span>
@@ -693,8 +808,8 @@ section:last-of-type{border-bottom:none}
       <div>
         <h4>Akses Cepat</h4>
         <ul>
-          <li><a href="https://link3.dewi67.net/register?ref=V44FMP2B" rel="noopener">Daftar</a></li>
-          <li><a href="https://link3.dewi67.net/register?ref=V44FMP2B" rel="noopener">Login</a></li>
+          <li><a href="https://link3.dewi67.net/register" rel="noopener">Daftar</a></li>
+          <li><a href="https://link3.dewi67.net/register" rel="noopener">Login</a></li>
         </ul>
       </div>
     </div>
