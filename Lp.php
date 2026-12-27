@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <!-- ====== GANTI domain di bawah dengan domain Anda ====== -->
-<link rel="canonical" href="https://gagatoto.example.com/">
+<link rel="canonical" href="https://hotelnarison.com/">
 <!-- <meta name="google-site-verification" content="ISI_KODE_VERIFIKASI_ANDA"> -->
 
 <title>Gagatoto — Halaman Resmi Daftar &amp; Login</title>
@@ -19,15 +19,15 @@
 <meta property="og:site_name" content="Gagatoto">
 <meta property="og:title" content="Gagatoto — Halaman Resmi Daftar &amp; Login">
 <meta property="og:description" content="Satu halaman untuk daftar dan login Gagatoto. Ringan, jelas, nyaman dibaca. Khusus pengguna 18+.">
-<meta property="og:url" content="https://gagatoto.example.com/">
-<meta property="og:image" content="https://gagatoto.example.com/og-image.jpg">
+<meta property="og:url" content="https://hotelnarison.com/">
+<meta property="og:image" content="https://hotelnarison.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Gagatoto — Halaman Resmi Daftar &amp; Login">
 <meta name="twitter:description" content="Satu halaman untuk daftar dan login Gagatoto. Ringan, jelas, nyaman dibaca. Khusus pengguna 18+.">
-<meta name="twitter:image" content="https://gagatoto.example.com/og-image.jpg">
+<meta name="twitter:image" content="https://hotelnarison.com/og-image.jpg">
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231c1917'/%3E%3Ctext x='50%25' y='60%25' font-family='Georgia,serif' font-size='36' fill='%23faf8f5' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
 
@@ -38,22 +38,22 @@
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://gagatoto.example.com/#website",
-      "url": "https://gagatoto.example.com/",
+      "@id": "https://hotelnarison.com/#website",
+      "url": "https://hotelnarison.com/",
       "name": "Gagatoto",
       "inLanguage": "id-ID",
       "description": "Halaman resmi Gagatoto untuk daftar dan login."
     },
     {
       "@type": "Organization",
-      "@id": "https://gagatoto.example.com/#organization",
+      "@id": "https://hotelnarison.com/#organization",
       "name": "Gagatoto",
-      "url": "https://gagatoto.example.com/",
-      "logo": "https://gagatoto.example.com/logo.png"
+      "url": "https://hotelnarison.com/",
+      "logo": "https://hotelnarison.com/logo.png"
     },
     {
       "@type": "FAQPage",
-      "@id": "https://gagatoto.example.com/#faq",
+      "@id": "https://hotelnarison.com/#faq",
       "mainEntity": [
         {
           "@type": "Question",
