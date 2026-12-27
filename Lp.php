@@ -5,31 +5,31 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <!-- ====== GANTI domain di bawah dengan domain Anda ====== -->
-<link rel="canonical" href="https://hotelnavyaheights.com/">
+<link rel="canonical" href="https://hotelpawanregency.in/">
 <!-- <meta name="google-site-verification" content="ISI_KODE_VERIFIKASI_ANDA"> -->
 
-<title>Gagatoto — Daftar &amp; Login Resmi | Langsung Satu Klik</title>
-<meta name="description" content="Halaman resmi Gagatoto. Klik Daftar atau Login untuk langsung menuju halaman resmi. Ringan, cepat, nyaman dibuka dari HP maupun komputer. Khusus pengguna 18+.">
+<title>Gagatoto — Halaman Resmi Daftar &amp; Login</title>
+<meta name="description" content="Halaman resmi Gagatoto. Klik Daftar atau Login untuk langsung menuju halaman pendaftaran resmi. Ringan, cepat, nyaman dibuka dari HP maupun komputer. Khusus pengguna 18+.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#FFFDF5">
+<meta name="theme-color" content="#07060f">
 <meta name="author" content="Gagatoto">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="id_ID">
 <meta property="og:site_name" content="Gagatoto">
-<meta property="og:title" content="Gagatoto — Daftar &amp; Login Resmi">
-<meta property="og:description" content="Klik Daftar atau Login untuk langsung menuju halaman resmi Gagatoto. Ringan, cepat, mobile friendly. Khusus 18+.">
-<meta property="og:url" content="https://hotelnavyaheights.com/">
-<meta property="og:image" content="https://hotelnavyaheights.com/og-image.jpg">
+<meta property="og:title" content="Gagatoto — Halaman Resmi Daftar &amp; Login">
+<meta property="og:description" content="Klik Daftar atau Login untuk langsung menuju halaman pendaftaran resmi Gagatoto. Ringan, cepat, mobile friendly. Khusus 18+.">
+<meta property="og:url" content="https://hotelpawanregency.in/">
+<meta property="og:image" content="https://hotelpawanregency.in/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Gagatoto — Daftar &amp; Login Resmi">
-<meta name="twitter:description" content="Klik Daftar atau Login untuk langsung menuju halaman resmi Gagatoto. Khusus 18+.">
-<meta name="twitter:image" content="https://hotelnavyaheights.com/og-image.jpg">
+<meta name="twitter:title" content="Gagatoto — Halaman Resmi Daftar &amp; Login">
+<meta name="twitter:description" content="Klik Daftar atau Login untuk langsung menuju halaman pendaftaran resmi Gagatoto. Khusus 18+.">
+<meta name="twitter:image" content="https://hotelpawanregency.in/og-image.jpg">
 
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0A'/%3E%3Ctext x='50%25' y='62%25' font-family='Arial,Helvetica,sans-serif' font-size='38' font-weight='900' fill='%23C8FF00' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c5cff'/%3E%3Cstop offset='1' stop-color='%2300e5ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='50%25' y='60%25' font-family='Arial,Helvetica,sans-serif' font-size='34' font-weight='800' fill='%2307060f' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
 
 <!-- ================= STRUCTURED DATA ================= -->
 <script type="application/ld+json">
@@ -38,22 +38,22 @@
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://hotelnavyaheights.com/#website",
-      "url": "https://hotelnavyaheights.com/",
+      "@id": "https://hotelpawanregency.in/#website",
+      "url": "https://hotelpawanregency.in/",
       "name": "Gagatoto",
       "inLanguage": "id-ID",
       "description": "Halaman resmi Gagatoto untuk daftar dan login."
     },
     {
       "@type": "Organization",
-      "@id": "https://hotelnavyaheights.com/#organization",
+      "@id": "https://hotelpawanregency.in/#organization",
       "name": "Gagatoto",
-      "url": "https://hotelnavyaheights.com/",
-      "logo": "https://hotelnavyaheights.com/logo.png"
+      "url": "https://hotelpawanregency.in/",
+      "logo": "https://hotelpawanregency.in/logo.png"
     },
     {
       "@type": "FAQPage",
-      "@id": "https://hotelnavyaheights.com/#faq",
+      "@id": "https://hotelpawanregency.in/#faq",
       "mainEntity": [
         {
           "@type": "Question",
@@ -103,300 +103,337 @@
 
 <style>
 :root{
-  --bg:#FFFDF5;
-  --ink:#0A0A0A;
-  --lime:#C8FF00;
-  --orange:#FF4D00;
-  --white:#FFFFFF;
-  --soft:#F3F1E7;
+  --bg:#07060f;
+  --bg-2:#0d0b1a;
+  --text:#f4f2ff;
+  --muted:#a5a0c4;
+  --line:rgba(255,255,255,.10);
+  --glass:rgba(255,255,255,.055);
+  --glass-2:rgba(255,255,255,.085);
+  --violet:#7c5cff;
+  --cyan:#00e5ff;
+  --pink:#ff4fd8;
+  --radius:22px;
   --max:1120px;
-  --bd:3px solid #0A0A0A;
-  --sh:6px 6px 0 #0A0A0A;
-  --sh-sm:4px 4px 0 #0A0A0A;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
   margin:0;
   background:var(--bg);
-  color:var(--ink);
+  color:var(--text);
   font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
   font-size:16px;
-  font-weight:500;
-  line-height:1.65;
+  line-height:1.7;
   -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
 }
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
-h1,h2,h3{
-  font-weight:900;
-  line-height:1.05;
-  letter-spacing:-.035em;
-  margin:0 0 16px;
-}
+h1,h2,h3{line-height:1.18;margin:0 0 14px;letter-spacing:-.025em}
 p{margin:0 0 16px}
 ul{margin:0;padding:0;list-style:none}
 .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 22px}
-.muted{color:#57534e}
+.muted{color:var(--muted)}
 
 .skip{
   position:absolute;left:-9999px;top:0;z-index:300;
-  background:var(--lime);color:var(--ink);
-  border:var(--bd);padding:10px 18px;font-weight:800;
+  background:var(--violet);color:#fff;
+  padding:10px 18px;border-radius:0 0 12px 0;font-weight:700;
 }
-.skip:focus{left:12px;top:12px}
+.skip:focus{left:0}
+
+/* ================= AURORA BACKGROUND ================= */
+.aurora{
+  position:fixed;inset:0;z-index:-1;overflow:hidden;
+  background:
+    radial-gradient(1200px 600px at 50% -10%, #14102b, transparent 70%),
+    var(--bg);
+}
+.blob{
+  position:absolute;border-radius:50%;
+  filter:blur(90px);opacity:.42;
+  will-change:transform;
+}
+.blob-1{
+  width:520px;height:520px;
+  background:radial-gradient(circle,var(--violet),transparent 70%);
+  top:-160px;left:-120px;
+  animation:float1 18s ease-in-out infinite;
+}
+.blob-2{
+  width:460px;height:460px;
+  background:radial-gradient(circle,var(--cyan),transparent 70%);
+  top:24%;right:-140px;
+  animation:float2 22s ease-in-out infinite;
+}
+.blob-3{
+  width:440px;height:440px;
+  background:radial-gradient(circle,var(--pink),transparent 70%);
+  bottom:-160px;left:26%;
+  animation:float3 26s ease-in-out infinite;
+  opacity:.30;
+}
+@keyframes float1{
+  0%,100%{transform:translate(0,0) scale(1)}
+  50%{transform:translate(70px,60px) scale(1.12)}
+}
+@keyframes float2{
+  0%,100%{transform:translate(0,0) scale(1)}
+  50%{transform:translate(-60px,80px) scale(1.08)}
+}
+@keyframes float3{
+  0%,100%{transform:translate(0,0) scale(1)}
+  50%{transform:translate(90px,-50px) scale(1.14)}
+}
 
 /* ================= HEADER ================= */
 .site-header{
   position:sticky;top:0;z-index:80;
-  background:var(--bg);
-  border-bottom:var(--bd);
+  background:rgba(7,6,15,.62);
+  backdrop-filter:blur(18px) saturate(160%);
+  border-bottom:1px solid var(--line);
 }
 .header-inner{
   display:flex;align-items:center;justify-content:space-between;
-  gap:18px;min-height:74px;
+  gap:18px;min-height:72px;
 }
 .brand{
-  display:flex;align-items:center;gap:10px;
-  font-weight:900;font-size:1.2rem;letter-spacing:-.03em;
+  display:flex;align-items:center;gap:11px;
+  font-weight:800;font-size:1.14rem;letter-spacing:-.02em;
 }
 .brand-mark{
-  width:40px;height:40px;
-  background:var(--ink);color:var(--lime);
-  border:var(--bd);
-  display:grid;place-items:center;
-  font-weight:900;font-size:1.15rem;
-  box-shadow:var(--sh-sm);
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--violet),var(--cyan));
+  color:#07060f;display:grid;place-items:center;
+  font-weight:900;font-size:1.05rem;
+  box-shadow:0 8px 24px rgba(124,92,255,.45);
+}
+.brand .grad{
+  background:linear-gradient(90deg,var(--violet),var(--cyan));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
 }
 
 .nav{display:flex;align-items:center;gap:26px}
 .nav a{
-  font-size:.86rem;font-weight:800;
-  text-transform:uppercase;letter-spacing:.06em;
-  padding-bottom:3px;border-bottom:3px solid transparent;
-  transition:border-color .15s;
+  font-size:.92rem;color:var(--muted);
+  transition:color .2s;
 }
-.nav a:hover,.nav a:focus{border-color:var(--orange)}
+.nav a:hover,.nav a:focus{color:var(--text)}
 
 .header-cta{display:flex;align-items:center;gap:10px}
 
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  font-family:inherit;font-size:.84rem;font-weight:900;
-  text-transform:uppercase;letter-spacing:.06em;
-  padding:12px 22px;
-  border:var(--bd);
-  background:var(--lime);color:var(--ink);
-  box-shadow:var(--sh-sm);
-  cursor:pointer;white-space:nowrap;
-  transition:transform .12s, box-shadow .12s, background .15s;
+  padding:12px 24px;border-radius:999px;
+  font-weight:700;font-size:.92rem;
+  border:1px solid transparent;cursor:pointer;white-space:nowrap;
+  transition:transform .15s,box-shadow .25s,background .25s,border-color .25s;
 }
-.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
-.btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
-.btn-orange{background:var(--orange);color:#fff}
-.btn-white{background:var(--white);color:var(--ink)}
-.btn-lg{padding:16px 30px;font-size:.92rem}
+.btn:active{transform:translateY(1px)}
+.btn-primary{
+  background:linear-gradient(135deg,var(--violet),var(--cyan));
+  color:#07060f;
+  box-shadow:0 10px 30px rgba(124,92,255,.42);
+}
+.btn-primary:hover{box-shadow:0 14px 40px rgba(0,229,255,.42)}
+.btn-glass{
+  background:var(--glass);color:var(--text);
+  border-color:var(--line);
+  backdrop-filter:blur(10px);
+}
+.btn-glass:hover{background:var(--glass-2);border-color:rgba(255,255,255,.28)}
+.btn-lg{padding:15px 32px;font-size:.98rem}
 .btn-block{width:100%}
 
 .menu-toggle{
-  display:none;background:var(--white);border:var(--bd);
-  color:var(--ink);font-size:1.05rem;line-height:1;
-  padding:9px 12px;cursor:pointer;box-shadow:var(--sh-sm);
+  display:none;background:var(--glass);border:1px solid var(--line);
+  color:var(--text);font-size:1.05rem;line-height:1;
+  padding:9px 12px;border-radius:12px;cursor:pointer;
 }
 
 /* ================= HERO ================= */
-.hero{
-  padding:70px 0 0;
-  border-bottom:var(--bd);
-  position:relative;
-  overflow:hidden;
+.hero{padding:88px 0 76px;position:relative}
+.hero-inner{max-width:840px;margin:0 auto;text-align:center}
+
+.chip{
+  display:inline-flex;align-items:center;gap:9px;
+  background:var(--glass);border:1px solid var(--line);
+  backdrop-filter:blur(12px);
+  color:var(--text);
+  font-size:.8rem;font-weight:700;letter-spacing:.04em;
+  padding:8px 18px;border-radius:999px;margin-bottom:26px;
 }
-.hero-grid{
-  display:grid;grid-template-columns:1.25fr .75fr;
-  gap:44px;align-items:start;padding-bottom:56px;
+.chip .dot-live{
+  width:8px;height:8px;border-radius:50%;
+  background:var(--cyan);
+  box-shadow:0 0 12px var(--cyan);
+  animation:pulse 2s ease-in-out infinite;
 }
-.sticker{
-  display:inline-block;
-  background:var(--orange);color:#fff;
-  border:var(--bd);box-shadow:var(--sh-sm);
-  font-size:.74rem;font-weight:900;
-  text-transform:uppercase;letter-spacing:.1em;
-  padding:7px 16px;margin-bottom:24px;
-  transform:rotate(-2deg);
+@keyframes pulse{
+  0%,100%{opacity:1;transform:scale(1)}
+  50%{opacity:.45;transform:scale(.8)}
 }
+
 .hero h1{
-  font-size:clamp(2.3rem,6vw,4rem);
-  margin-bottom:22px;
+  font-size:clamp(2.05rem,5.2vw,3.4rem);
+  margin-bottom:20px;
+  letter-spacing:-.035em;
 }
-.hero h1 .hl{
-  background:var(--lime);
-  border:var(--bd);
-  padding:0 10px;
-  display:inline-block;
-  box-shadow:var(--sh-sm);
-  transform:rotate(-1deg);
+.hero h1 .grad{
+  background:linear-gradient(90deg,var(--violet),var(--cyan),var(--pink));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
 }
 .hero-lead{
-  font-size:1.05rem;color:#3f3f46;
-  max-width:50ch;margin-bottom:30px;
+  font-size:1.06rem;color:var(--muted);
+  max-width:56ch;margin:0 auto 32px;
 }
 .hero-actions{
-  display:flex;flex-wrap:wrap;gap:14px;margin-bottom:26px;
+  display:flex;justify-content:center;flex-wrap:wrap;
+  gap:14px;margin-bottom:30px;
 }
-.hero-points{
-  display:flex;flex-wrap:wrap;gap:10px 24px;
-  font-size:.84rem;font-weight:700;
-  text-transform:uppercase;letter-spacing:.05em;
+.hero-note{
+  display:inline-flex;align-items:center;gap:9px;
+  font-size:.86rem;color:var(--muted);
 }
-.hero-points li{display:flex;align-items:center;gap:8px}
 .tick{
-  width:20px;height:20px;flex:0 0 auto;
-  background:var(--lime);border:2px solid var(--ink);
+  width:19px;height:19px;border-radius:50%;flex:0 0 auto;
+  background:rgba(0,229,255,.14);color:var(--cyan);
   display:grid;place-items:center;
-  font-size:.65rem;font-weight:900;
+  font-size:.68rem;font-weight:900;
 }
 
-/* Kartu aksi di hero */
-.action-box{
-  background:var(--white);
-  border:var(--bd);
-  box-shadow:var(--sh);
-  padding:26px;
+/* ================= GLASS STATS ================= */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:14px;margin-top:52px;
 }
-.action-box h2{
-  font-size:1.15rem;margin-bottom:6px;
+.stat{
+  background:var(--glass);
+  border:1px solid var(--line);
+  backdrop-filter:blur(14px);
+  border-radius:18px;
+  padding:20px 14px;text-align:center;
+  transition:transform .2s,border-color .2s,background .2s;
 }
-.action-box .sub{
-  font-size:.86rem;color:#57534e;margin-bottom:20px;
+.stat:hover{
+  transform:translateY(-4px);
+  border-color:rgba(124,92,255,.5);
+  background:var(--glass-2);
 }
-.action-box .btn{margin-bottom:12px}
-.action-box .btn:last-of-type{margin-bottom:0}
-.mini-stats{
-  display:grid;grid-template-columns:repeat(3,1fr);
-  gap:10px;margin-top:20px;padding-top:20px;
-  border-top:2px dashed var(--ink);
+.stat b{
+  display:block;font-size:1.4rem;letter-spacing:-.02em;
+  background:linear-gradient(90deg,var(--violet),var(--cyan));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
 }
-.mini-stats div{text-align:center}
-.mini-stats b{
-  display:block;font-size:1.05rem;font-weight:900;
-  letter-spacing:-.02em;
-}
-.mini-stats small{
-  font-size:.68rem;font-weight:700;
-  .mini-stats small{
-  font-size:.68rem;font-weight:700;
-  text-transform:uppercase;letter-spacing:.06em;color:#57534e;
-}
-
-/* ================= TICKER BAR ================= */
-.ticker{
-  background:var(--ink);color:var(--lime);
-  border-top:var(--bd);border-bottom:var(--bd);
-  overflow:hidden;padding:14px 0;
-}
-.ticker-track{
-  display:flex;gap:44px;white-space:nowrap;
-  font-size:.82rem;font-weight:900;
-  text-transform:uppercase;letter-spacing:.14em;
-  animation:slide 26s linear infinite;
-  width:max-content;
-}
-.ticker-track span{display:inline-flex;align-items:center;gap:44px}
-.ticker-track span::after{content:"◆";color:var(--orange)}
-@keyframes slide{
-  from{transform:translateX(0)}
-  to{transform:translateX(-50%)}
-}
+.stat small{font-size:.76rem;color:var(--muted)}
 
 /* ================= SECTION ================= */
 section{padding:76px 0}
-.sec-head{max-width:660px;margin-bottom:44px}
-.sec-tag{
+.section-head{max-width:660px;margin:0 auto 46px;text-align:center}
+.eyebrow{
   display:inline-block;
-  background:var(--lime);border:var(--bd);
-  font-size:.72rem;font-weight:900;
-  text-transform:uppercase;letter-spacing:.1em;
-  padding:5px 14px;margin-bottom:18px;
-  box-shadow:var(--sh-sm);
+  font-size:.74rem;font-weight:800;
+  letter-spacing:.16em;text-transform:uppercase;
+  color:var(--cyan);margin-bottom:14px;
 }
-.sec-head h2{font-size:clamp(1.7rem,3.6vw,2.5rem)}
-.sec-head p{color:#3f3f46;margin:0}
+.section-head h2{font-size:clamp(1.5rem,3.2vw,2.15rem);margin-bottom:12px}
+.section-head p{color:var(--muted);margin:0}
 
-/* ================= KARTU GRID ================= */
-.cards{
-  display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
+/* ================= GLASS CARDS ================= */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.glass-card{
+  background:var(--glass);
+  border:1px solid var(--line);
+  backdrop-filter:blur(16px);
+  border-radius:var(--radius);
+  padding:28px;
+  position:relative;
+  overflow:hidden;
+  transition:transform .25s,border-color .25s,background .25s;
 }
-.card{
-  background:var(--white);
-  border:var(--bd);
-  box-shadow:var(--sh);
-  padding:26px;
-  transition:transform .15s, box-shadow .15s;
+.glass-card::before{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(135deg,rgba(124,92,255,.14),transparent 55%);
+  opacity:0;transition:opacity .3s;pointer-events:none;
 }
-.card:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--ink)}
-.card .num{
-  width:42px;height:42px;
-  background:var(--ink);color:var(--lime);
+.glass-card:hover{
+  transform:translateY(-5px);
+  border-color:rgba(124,92,255,.45);
+  background:var(--glass-2);
+}
+.glass-card:hover::before{opacity:1}
+.glass-card h3{font-size:1.04rem;margin-bottom:9px;position:relative}
+.glass-card p{font-size:.93rem;color:var(--muted);margin:0;position:relative}
+.glass-icon{
+  width:48px;height:48px;border-radius:15px;
+  background:linear-gradient(135deg,rgba(124,92,255,.24),rgba(0,229,255,.16));
+  border:1px solid var(--line);
+  color:var(--cyan);
   display:grid;place-items:center;
-  font-weight:900;font-size:1rem;
-  margin-bottom:16px;
+  font-size:1.2rem;font-weight:800;
+  margin-bottom:18px;position:relative;
 }
-.card h3{font-size:1.05rem;margin-bottom:8px}
-.card p{font-size:.92rem;color:#3f3f46;margin:0}
-.card.accent{background:var(--lime)}
-.card.accent .num{background:var(--ink);color:var(--lime)}
-.card.accent p{color:#1c1917}
 
 /* ================= LANGKAH ================= */
 .steps{
-  display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
   counter-reset:st;
 }
 .step{
-  background:var(--white);border:var(--bd);
-  box-shadow:var(--sh);padding:26px;position:relative;
+  background:var(--glass);
+  border:1px solid var(--line);
+  backdrop-filter:blur(16px);
+  border-radius:var(--radius);
+  padding:28px;position:relative;
+  transition:transform .25s,border-color .25s;
 }
+.step:hover{transform:translateY(-5px);border-color:rgba(0,229,255,.45)}
 .step::before{
-  counter-increment:st;content:"0" counter(st);
-  position:absolute;top:-18px;left:22px;
-  background:var(--orange);color:#fff;
-  border:var(--bd);
-  font-size:.82rem;font-weight:900;
-  letter-spacing:.06em;
-  padding:5px 12px;
+  counter-increment:st;
+  content:"0" counter(st);
+  position:absolute;top:-16px;left:26px;
+  background:linear-gradient(135deg,var(--violet),var(--cyan));
+  color:#07060f;
+  font-size:.78rem;font-weight:900;letter-spacing:.06em;
+  padding:6px 14px;border-radius:999px;
+  box-shadow:0 8px 22px rgba(124,92,255,.45);
 }
-.step h3{
-  font-size:1.02rem;margin:16px 0 8px;
-}
-.step p{font-size:.92rem;color:#3f3f46;margin:0}
+.step h3{font-size:1.02rem;margin:16px 0 9px}
+.step p{font-size:.93rem;color:var(--muted);margin:0}
 
-/* ================= BLOK CTA ================= */
-.cta-block{
-  background:var(--ink);color:#fff;
-  border:var(--bd);
-  box-shadow:var(--sh);
-  padding:52px 34px;
-  text-align:center;
+/* ================= CTA GLASS PANEL ================= */
+.cta-panel{
   position:relative;
+  background:linear-gradient(135deg,rgba(124,92,255,.20),rgba(0,229,255,.12));
+  border:1px solid rgba(255,255,255,.16);
+  backdrop-filter:blur(20px);
+  border-radius:28px;
+  padding:56px 32px;
+  text-align:center;
   overflow:hidden;
+  box-shadow:0 30px 80px rgba(0,0,0,.45);
 }
-.cta-block::after{
+.cta-panel::before{
   content:"";position:absolute;
-  width:260px;height:260px;border-radius:50%;
-  background:var(--lime);opacity:.14;
-  right:-90px;top:-90px;
+  width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(124,92,255,.55),transparent 70%);
+  top:-180px;left:-120px;filter:blur(40px);
+  pointer-events:none;
 }
-.cta-block h2{
-  font-size:clamp(1.7rem,3.6vw,2.5rem);
+.cta-panel::after{
+  content:"";position:absolute;
+  width:380px;height:380px;border-radius:50%;
+  background:radial-gradient(circle,rgba(0,229,255,.42),transparent 70%);
+  bottom:-170px;right:-110px;filter:blur(40px);
+  pointer-events:none;
+}
+.cta-panel h2{
+  font-size:clamp(1.55rem,3.4vw,2.2rem);
   margin-bottom:12px;position:relative;
 }
-.cta-block h2 .hl{
-  background:var(--lime);color:var(--ink);
-  padding:0 10px;display:inline-block;
-}
-.cta-block p{
-  color:#d4d4d8;max-width:52ch;margin:0 auto 26px;
-  position:relative;
+.cta-panel p{
+  color:#cfcbe8;max-width:52ch;margin:0 auto 28px;position:relative;
 }
 .cta-actions{
   display:flex;justify-content:center;flex-wrap:wrap;
@@ -404,138 +441,125 @@ section{padding:76px 0}
 }
 
 /* ================= FAQ ================= */
-.faq{
-  max-width:820px;display:grid;gap:14px;
-}
+.faq{max-width:820px;margin:0 auto;display:grid;gap:14px}
 .faq details{
-  background:var(--white);
-  border:var(--bd);
-  box-shadow:var(--sh-sm);
-  transition:box-shadow .15s, transform .15s;
+  background:var(--glass);
+  border:1px solid var(--line);
+  backdrop-filter:blur(14px);
+  border-radius:18px;
+  overflow:hidden;
+  transition:border-color .25s,background .25s;
 }
 .faq details[open]{
-  box-shadow:var(--sh);
-  transform:translate(-2px,-2px);
+  border-color:rgba(124,92,255,.45);
+  background:var(--glass-2);
 }
 .faq summary{
   cursor:pointer;list-style:none;
-  padding:18px 22px;
-  font-weight:900;font-size:.98rem;
-  letter-spacing:-.01em;
+  padding:19px 24px;
+  font-weight:700;font-size:.98rem;
   display:flex;justify-content:space-between;
-  align-items:center;gap:16px;
+  align-items:center;gap:18px;
 }
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{
   content:"+";
-  background:var(--lime);border:2px solid var(--ink);
-  width:26px;height:26px;flex:0 0 auto;
-  display:grid;place-items:center;
-  font-size:1rem;font-weight:900;
-  transition:transform .15s;
+  color:var(--cyan);font-size:1.35rem;font-weight:700;
+  line-height:1;flex:0 0 auto;
+  transition:transform .25s;
 }
-.faq details[open] summary::after{
-  transform:rotate(45deg);
-  background:var(--orange);color:#fff;
-}
+.faq details[open] summary::after{transform:rotate(45deg)}
 .faq .answer{
-  padding:0 22px 20px;
-  font-size:.93rem;color:#3f3f46;
-  border-top:2px dashed var(--ink);
-  margin-top:0;padding-top:16px;
+  padding:0 24px 22px;
+  color:var(--muted);font-size:.93rem;
 }
 
-/* ================= CATATAN ================= */
+/* ================= NOTICE ================= */
 .notice{
-  max-width:820px;
-  background:var(--soft);
-  border:var(--bd);
-  border-left:10px solid var(--orange);
+  max-width:820px;margin:0 auto;
+  background:var(--glass);
+  border:1px solid var(--line);
+  border-left:3px solid var(--violet);
+  backdrop-filter:blur(12px);
+  border-radius:16px;
   padding:20px 24px;
-  font-size:.86rem;color:#3f3f46;
+  font-size:.86rem;color:var(--muted);
 }
-.notice strong{color:var(--ink)}
+.notice strong{color:var(--text)}
 
 /* ================= FOOTER ================= */
 .site-footer{
-  background:var(--ink);color:#d4d4d8;
-  border-top:var(--bd);
-  padding:52px 0 26px;
+  border-top:1px solid var(--line);
+  background:rgba(7,6,15,.55);
+  backdrop-filter:blur(14px);
+  padding:52px 0 28px;
   font-size:.9rem;
 }
 .footer-grid{
   display:grid;grid-template-columns:1.5fr 1fr 1fr;
-  gap:36px;padding-bottom:32px;
-  border-bottom:2px solid rgba(255,255,255,.16);
-}
-.site-footer .brand{color:#fff}
-.site-footer .brand-mark{
-  background:var(--lime);color:var(--ink);
-  box-shadow:4px 4px 0 var(--orange);
-}
-.footer-grid p{
-  color:#a1a1aa;max-width:38ch;
-  font-size:.87rem;margin:16px 0 0;
+  gap:36px;margin-bottom:32px;
 }
 .footer-grid h4{
-  font-size:.72rem;font-weight:900;
-  text-transform:uppercase;letter-spacing:.14em;
-  color:var(--lime);margin:0 0 16px;
+  font-size:.74rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--cyan);
+  margin:0 0 16px;font-weight:800;
 }
 .footer-grid ul{display:grid;gap:11px}
-.footer-grid a{transition:color .15s}
-.footer-grid a:hover{color:var(--lime)}
-.age-mark{
+.footer-grid a{color:var(--muted);transition:color .2s}
+.footer-grid a:hover{color:var(--text)}
+.footer-grid p{color:var(--muted);max-width:38ch;font-size:.87rem;margin:16px 0 0}
+.age-pill{
   display:inline-block;
-  background:var(--orange);color:#fff;
-  border:2px solid #fff;
-  font-size:.72rem;font-weight:900;
-  letter-spacing:.06em;
-  padding:4px 13px;margin-top:16px;
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:999px;padding:4px 14px;
+  font-size:.75rem;font-weight:800;
+  color:var(--cyan);margin-top:16px;
 }
 .footer-bottom{
+  border-top:1px solid var(--line);
   padding-top:22px;
   display:flex;flex-wrap:wrap;gap:10px;
   justify-content:space-between;
-  color:#71717a;font-size:.82rem;
+  color:var(--muted);font-size:.82rem;
 }
 
 /* ================= RESPONSIVE ================= */
-@media (max-width:960px){
-  .hero-grid{grid-template-columns:1fr;gap:36px}
-  .cards,.steps{grid-template-columns:1fr 1fr}
+@media (max-width:980px){
+  .grid-3,.steps{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
   .footer-grid{grid-template-columns:1fr 1fr}
 }
 @media (max-width:700px){
   .nav{
-    position:absolute;top:74px;left:0;right:0;
-    background:var(--bg);
-    border-bottom:var(--bd);
+    position:absolute;top:72px;left:0;right:0;
+    background:rgba(7,6,15,.96);
+    backdrop-filter:blur(18px);
+    border-bottom:1px solid var(--line);
     flex-direction:column;align-items:stretch;gap:0;
     padding:6px 22px 16px;display:none;
   }
   .nav.open{display:flex}
   .nav a{
-    padding:14px 0;font-size:.95rem;
-    border-bottom:2px solid var(--ink);
+    padding:14px 0;font-size:1rem;
+    border-bottom:1px solid var(--line);
   }
   .nav a:last-child{border-bottom:none}
   .menu-toggle{display:block}
-  .header-cta .btn-white{display:none}
-  .cards,.steps{grid-template-columns:1fr}
+  .header-cta .btn-glass{display:none}
+  .grid-3,.steps{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
   .footer-grid{grid-template-columns:1fr}
-  .hero{padding:52px 0 0}
-  .hero-grid{padding-bottom:44px}
+  .hero{padding:60px 0 56px}
   section{padding:56px 0}
   .hero-actions .btn{width:100%}
-  .cta-block{padding:40px 22px}
+  .cta-panel{padding:42px 22px;border-radius:22px}
   .cta-actions .btn{width:100%}
-  .mini-stats{grid-template-columns:1fr 1fr}
+  .blob-1,.blob-2,.blob-3{filter:blur(70px)}
 }
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important}
   html{scroll-behavior:auto}
-  .ticker-track{animation:none}
+  .blob{animation:none}
 }
 </style>
 </head>
@@ -543,12 +567,19 @@ section{padding:76px 0}
 
 <a class="skip" href="#main">Langsung ke konten utama</a>
 
+<!-- ================= AURORA BACKGROUND ================= -->
+<div class="aurora" aria-hidden="true">
+  <span class="blob blob-1"></span>
+  <span class="blob blob-2"></span>
+  <span class="blob blob-3"></span>
+</div>
+
 <!-- ================= HEADER ================= -->
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="/" aria-label="Gagatoto - Beranda">
       <span class="brand-mark" aria-hidden="true">G</span>
-      <span>GAGATOTO</span>
+      <span>Gaga<span class="grad">toto</span></span>
     </a>
 
     <nav class="nav" id="nav" aria-label="Navigasi utama">
@@ -559,8 +590,8 @@ section{padding:76px 0}
     </nav>
 
     <div class="header-cta">
-      <a class="btn btn-white" href="https://link3.dewi67.net/register" rel="noopener">Login</a>
-      <a class="btn" href="https://link3.dewi67.net/register" rel="noopener">Daftar</a>
+      <a class="btn btn-glass" href="https://link3.dewi67.net/register" rel="noopener">Login</a>
+      <a class="btn btn-primary" href="https://link3.dewi67.net/register" rel="noopener">Daftar</a>
       <button class="menu-toggle" id="menuToggle" type="button"
               aria-label="Buka menu" aria-expanded="false" aria-controls="nav">☰</button>
     </div>
@@ -571,89 +602,65 @@ section{padding:76px 0}
 
   <!-- ================= HERO ================= -->
   <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap hero-grid">
-      <div>
-        <span class="sticker">Halaman Resmi</span>
+    <div class="wrap">
+      <div class="hero-inner">
+        <span class="chip">
+          <span class="dot-live" aria-hidden="true"></span>
+          Halaman Resmi Gagatoto
+        </span>
 
         <h1 id="hero-title">
-          Daftar &amp; Login<br>
-          <span class="hl">Gagatoto</span><br>
-          Langsung Satu Klik.
+          Daftar &amp; Login <span class="grad">Gagatoto</span><br>
+          Cepat, Ringan, Tanpa Ribet
         </h1>
 
         <p class="hero-lead">
-          Tekan tombol di bawah dan Anda langsung diarahkan ke halaman pendaftaran resmi.
-          Tanpa popup, tanpa tautan berlapis, dan tetap ringan dibuka dari ponsel.
+          Satu halaman untuk mengakses pendaftaran dan login Gagatoto.
+          Tampilan modern, ringan dibuka di HP, dan prosesnya dibuat sesederhana mungkin.
         </p>
 
         <div class="hero-actions">
-          <a class="btn btn-orange btn-lg" href="https://link3.dewi67.net/register" rel="noopener">Daftar Sekarang →</a>
-          <a class="btn btn-lg" href="https://link3.dewi67.net/register" rel="noopener">Login Member</a>
+          <a class="btn btn-primary btn-lg" href="https://link3.dewi67.net/register" rel="noopener">Daftar Sekarang →</a>
+          <a class="btn btn-glass btn-lg" href="https://link3.dewi67.net/register" rel="noopener">Login Member</a>
         </div>
 
-        <ul class="hero-points">
-          <li><span class="tick" aria-hidden="true">✓</span> Akses 24 jam</li>
-          <li><span class="tick" aria-hidden="true">✓</span> Mobile friendly</li>
-          <li><span class="tick" aria-hidden="true">✓</span> Khusus 18+</li>
-        </ul>
+        <span class="hero-note">
+          <span class="tick" aria-hidden="true">✓</span>
+          Gratis dibuka · Tanpa popup · Khusus 18+
+        </span>
+
+        <div class="stats">
+          <div class="stat"><b>24/7</b><small>Akses Kapan Saja</small></div>
+          <div class="stat"><b>3</b><small>Langkah Daftar</small></div>
+          <div class="stat"><b>100%</b><small>Mobile Friendly</small></div>
+          <div class="stat"><b>18+</b><small>Usia Minimal</small></div>
+        </div>
       </div>
-
-      <aside class="action-box" aria-label="Akses cepat">
-        <h2>Akses Cepat</h2>
-        <p class="sub">Pilih salah satu tombol di bawah ini.</p>
-
-        <a class="btn btn-orange btn-block btn-lg" href="https://link3.dewi67.net/register" rel="noopener">Daftar Akun</a>
-        <a class="btn btn-white btn-block btn-lg" href="https://link3.dewi67.net/register" rel="noopener">Masuk ke Akun</a>
-
-        <div class="mini-stats">
-          <div><b>24/7</b><small>Akses</small></div>
-          <div><b>3</b><small>Langkah</small></div>
-          <div><b>18+</b><small>Usia</small></div>
-        </div>
-      </aside>
     </div>
   </section>
-
-  <!-- ================= TICKER ================= -->
-  <div class="ticker" aria-hidden="true">
-    <div class="ticker-track">
-      <span>Gagatoto</span>
-      <span>Daftar Mudah</span>
-      <span>Login Cepat</span>
-      <span>Akses 24 Jam</span>
-      <span>Mobile Friendly</span>
-      <span>Khusus 18+</span>
-      <span>Gagatoto</span>
-      <span>Daftar Mudah</span>
-      <span>Login Cepat</span>
-      <span>Akses 24 Jam</span>
-      <span>Mobile Friendly</span>
-      <span>Khusus 18+</span>
-    </div>
-  </div>
 
   <!-- ================= TENTANG ================= -->
   <section id="tentang" aria-labelledby="tentang-title">
     <div class="wrap">
-      <div class="sec-head">
-        <span class="sec-tag">Tentang</span>
-        <h2 id="tentang-title">Satu Halaman, Semua Jelas</h2>
-        <p>Halaman informasi resmi yang membantu Anda menemukan tautan daftar dan login Gagatoto tanpa harus mencari.</p>
+      <div class="section-head">
+        <span class="eyebrow">Tentang</span>
+        <h2 id="tentang-title">Semua yang Anda Butuhkan di Satu Halaman</h2>
+        <p>Dirancang agar Anda langsung menemukan tombol daftar dan login tanpa harus mencari.</p>
       </div>
 
-      <div class="cards">
-        <article class="card accent">
-          <div class="num" aria-hidden="true">01</div>
+      <div class="grid-3">
+        <article class="glass-card">
+          <div class="glass-icon" aria-hidden="true">⚡</div>
           <h3>Halaman Ringan</h3>
           <p>Tanpa gambar berat dan tanpa skrip berlebih, halaman tetap cepat dimuat meski koneksi sedang lambat.</p>
         </article>
-        <article class="card">
-          <div class="num" aria-hidden="true">02</div>
+        <article class="glass-card">
+          <div class="glass-icon" aria-hidden="true">📱</div>
           <h3>Responsif</h3>
           <p>Tata letak menyesuaikan layar ponsel, tablet, dan desktop tanpa perlu membesarkan halaman.</p>
         </article>
-        <article class="card">
-          <div class="num" aria-hidden="true">03</div>
+        <article class="glass-card">
+          <div class="glass-icon" aria-hidden="true">🔗</div>
           <h3>Tautan Jelas</h3>
           <p>Tombol Daftar dan Login ditempatkan di beberapa titik agar mudah dijangkau kapan saja.</p>
         </article>
@@ -662,39 +669,39 @@ section{padding:76px 0}
   </section>
 
   <!-- ================= KEUNGGULAN ================= -->
-  <section id="keunggulan" aria-labelledby="keunggulan-title"
-           style="background:var(--soft);border-top:var(--bd);border-bottom:var(--bd);">
+  <section id="keunggulan" aria-labelledby="keunggulan-title">
     <div class="wrap">
-      <div class="sec-head">
-        <span class="sec-tag">Keunggulan</span>
+      <div class="section-head">
+        <span class="eyebrow">Keunggulan</span>
         <h2 id="keunggulan-title">Kenapa Halaman Ini Nyaman Dipakai</h2>
         <p>Dirancang sederhana agar Anda langsung menemukan yang dicari.</p>
       </div>
 
-      <div class="cards">
-        <article class="card">
-          <div class="num" aria-hidden="true">✓</div>
+      <div class="grid-3">
+        <article class="glass-card">
+          <div class="glass-icon" aria-hidden="true">✓</div>
           <h3>Struktur Rapi</h3>
           <p>Konten tersusun jelas dari atas ke bawah, mudah dibaca di layar kecil sekalipun.</p>
         </article>
-        <article class="card">
-          <div class="num" aria-hidden="true">→</div>
+        <article class="glass-card">
+          <div class="glass-icon" aria-hidden="true">→</div>
           <h3>Tautan Terarah</h3>
           <p>Semua tombol mengarah langsung ke halaman resmi pendaftaran Gagatoto.</p>
         </article>
-        <article class="card">
-          <div class="num" aria-hidden="true">?</div>
+        <article class="glass-card">
+          <div class="glass-icon" aria-hidden="true">?</div>
           <h3>FAQ Lengkap</h3>
           <p>Pertanyaan umum seputar pendaftaran dijawab singkat dan mudah dipahami.</p>
         </article>
       </div>
     </div>
   </section>
+
   <!-- ================= LANGKAH ================= -->
   <section id="langkah" aria-labelledby="langkah-title">
     <div class="wrap">
-      <div class="sec-head">
-        <span class="sec-tag">Langkah</span>
+      <div class="section-head">
+        <span class="eyebrow">Langkah</span>
         <h2 id="langkah-title">Cara Daftar dalam 3 Langkah</h2>
         <p>Ikuti urutan berikut untuk membuat akun baru.</p>
       </div>
@@ -716,15 +723,15 @@ section{padding:76px 0}
     </div>
   </section>
 
-  <!-- ================= CTA BLOK ================= -->
+  <!-- ================= CTA PANEL ================= -->
   <section aria-labelledby="cta-title" style="padding-top:0">
     <div class="wrap">
-      <div class="cta-block">
-        <h2 id="cta-title">Siap <span class="hl">Memulai</span>?</h2>
-        <p>Akses halaman resmi Gagatoto sekarang juga melalui tombol di bawah ini.</p>
+      <div class="cta-panel">
+        <h2 id="cta-title">Siap Memulai?</h2>
+        <p>Akses halaman resmi Gagatoto sekarang melalui tombol di bawah ini.</p>
         <div class="cta-actions">
-          <a class="btn btn-orange btn-lg" href="https://link3.dewi67.net/register" rel="noopener">Daftar Sekarang →</a>
-          <a class="btn btn-lg" href="https://link3.dewi67.net/register" rel="noopener">Login Member</a>
+          <a class="btn btn-primary btn-lg" href="https://link3.dewi67.net/register" rel="noopener">Daftar Sekarang →</a>
+          <a class="btn btn-glass btn-lg" href="https://link3.dewi67.net/register" rel="noopener">Login Member</a>
         </div>
       </div>
     </div>
@@ -733,8 +740,8 @@ section{padding:76px 0}
   <!-- ================= FAQ ================= -->
   <section id="faq" aria-labelledby="faq-title" style="padding-top:0">
     <div class="wrap">
-      <div class="sec-head">
-        <span class="sec-tag">FAQ</span>
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
         <h2 id="faq-title">Pertanyaan yang Sering Diajukan</h2>
         <p>Jawaban singkat untuk pertanyaan yang paling umum.</p>
       </div>
@@ -763,8 +770,7 @@ section{padding:76px 0}
         <details>
           <summary>Berapa usia minimal pengguna?</summary>
           <div class="answer">Pengguna minimal berusia 18 tahun.</div>
-        </details>
-      </div>
+          </div>
     </div>
   </section>
 
@@ -787,12 +793,12 @@ section{padding:76px 0}
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <div class="brand">
+        <div class="brand" style="margin-bottom:6px">
           <span class="brand-mark" aria-hidden="true">G</span>
-          <span>GAGATOTO</span>
+          <span>Gaga<span class="grad">toto</span></span>
         </div>
         <p>Halaman informasi resmi untuk akses pendaftaran dan login Gagatoto.</p>
-        <span class="age-mark">18+</span>
+        <span class="age-pill">18+</span>
       </div>
 
       <div>
